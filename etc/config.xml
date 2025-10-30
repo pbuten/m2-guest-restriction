@@ -1,0 +1,17 @@
+<?xml version="1.0" ?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+    <default>
+        <buten_guest_restriction>
+            <general>
+                <enable>0</enable>
+                <pages>customer/account/login
+customer/account/create
+customer/account/forgotpassword
+customer/account/logoutSuccess</pages>
+                <remove_blocks>0</remove_blocks>
+                <blocks>top.search</blocks>
+            </general>
+        </buten_guest_restriction>
+    </default>
+</config>

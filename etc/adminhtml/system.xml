@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
+    <system>
+        <tab id="buten" translate="label" sortOrder="999">
+            <label>Buten</label>
+        </tab>
+        <section id="buten_guest_restriction" sortOrder="10" showInWebsite="1" showInStore="1" showInDefault="1"
+                 translate="label">
+            <label>GuestRestriction</label>
+            <tab>buten</tab>
+            <resource>Buten_GuestRestriction::config_buten_guestrestriction</resource>
+            <group id="general" sortOrder="10" showInWebsite="1" showInStore="1" showInDefault="1" translate="label">
+                <label>General</label>
+                <field id="enable" type="select" sortOrder="10" showInWebsite="1" showInStore="1" showInDefault="1"
+                       translate="label">
+                    <label>Enable</label>
+                    <source_model>Magento\Config\Model\Config\Source\Enabledisable</source_model>
+                    <comment>If enabled, the user can access only the pages listed below.</comment>
+                </field>
+                <field id="pages" type="textarea" sortOrder="20" showInWebsite="1" showInStore="1" showInDefault="1"
+                       translate="label">
+                    <label>Allowed pages</label>
+                    <comment>List of pages the not logged-in users can access (e.g. login, about). Enter each page URI on a new line.</comment>
+                </field>
+                <field id="remove_blocks" type="select" sortOrder="30" showInWebsite="1" showInStore="1" showInDefault="1"
+                       translate="label">
+                    <label>Remove blocks</label>
+                    <source_model>Magento\Config\Model\Config\Source\Enabledisable</source_model>
+                    <comment>If enabled, the blocks listed below will be removed from the allowed pages (e.g. search, minicart or entire header).</comment>
+                </field>
+                <field id="blocks" type="textarea" sortOrder="40" showInWebsite="1" showInStore="1" showInDefault="1"
+                       translate="label">
+                    <label>Blocks to be removed</label>
+                    <comment>Enter each block name on a new line.</comment>
+                </field>
+            </group>
+        </section>
+    </system>
+</config>
